@@ -23,7 +23,6 @@ public class ConsentService
     public void RequestConsent(int age)
     {
         bool isUnderAgeOfConsent = age < GetConsentAgeByCountryCode();
-        UnityEngine.Debug.Log("baþladým");
 
         ConsentRequestParameters requestParameters =
             new ConsentRequestParameters

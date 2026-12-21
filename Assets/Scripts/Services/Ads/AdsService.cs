@@ -56,8 +56,6 @@ public class AdsService
 
     public void InitializeAds(int age)
     {
-        Debug.Log("ads baþlýyor");
-
         RequestConfiguration requestConfiguration = new RequestConfiguration
         {
             AgeRestrictedTreatment = age switch
