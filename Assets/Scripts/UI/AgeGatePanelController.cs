@@ -6,9 +6,6 @@ using UnityEngine.UI;
 
 public class AgeGatePanelController : MonoBehaviour
 {
-    //[Header("UI")]
-    //[SerializeField] private WarningTextAnimator warningText;
-
     [Header("Dropdowns")]
     [SerializeField] private TMP_Dropdown monthDropdown;
     [SerializeField] private TMP_Dropdown dayDropdown;
@@ -104,13 +101,12 @@ public class AgeGatePanelController : MonoBehaviour
 
         if (!isDateSelected || !isDateValid)
         {
-            //warningText.ShowWarning("Please select your age!");
-            Debug.Log("geçerli bir yaþ girin!");
+            Debug.Log("Please enter a valid age!");
             return;
         }
 
         OnBirthDateConfirmed?.Invoke(birthDate);
 
-        Debug.Log($"Doðum Tarihi: {birthDate:dd.MM.yyyy}");
+        Debug.Log($"Birth Date: {birthDate:dd.MM.yyyy}");
     }
 }
